@@ -175,5 +175,5 @@ into SPSS, R, or Python for Kruskal-Wallis / Mann-Whitney analysis.
 ## Contributors
 
 - [Michael Kryvonis](https://github.com/nunera)
-- [Zachary](https://github.com/ZacharySF)
+- [Zachary Stubbs](https://github.com/ZacharySF)
 
