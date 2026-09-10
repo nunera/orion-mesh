@@ -171,3 +171,9 @@ into SPSS, R, or Python for Kruskal-Wallis / Mann-Whitney analysis.
   arrived within the trial window despite reliability.
 - **Reproducibility**: NixOS declarative configs mean identical environments
   across nodes and across experiment sessions.
+
+## Contributors
+
+- [Michael Kryvonis](https://github.com/nunera)
+- [Zachary](https://github.com/ZacharySF)
+
