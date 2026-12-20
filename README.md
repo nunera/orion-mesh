@@ -1,6 +1,6 @@
 # Orion Mesh — H.264 Video Load vs ROS 2 Control Message Latency
 
-AP Research experiment: measuring the impact of H.264 video streaming on
+Research experiment: measuring the impact of H.264 video streaming on
 ROS 2 DDS control-message delivery in a BATMAN-adv mesh network.
 
 ## What this measures
